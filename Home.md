@@ -1,1 +1,4 @@
-Welcome to the sturdy-fiesta wiki!
+Welcome to the Kingston's Application wiki!
+
+Here are the available pages:
+* [Requirements](https://github.com/Kingston2317/sturdy-fiesta/wiki/Requirements)
