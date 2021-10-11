@@ -1,3 +1,4 @@
+# Functional Requirements
 ## User Management (Login / Signup):
 * Types Of users:
     1. Customer
