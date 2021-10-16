@@ -45,3 +45,5 @@
 # Future scope:
 * Connect customers with engineers(interior,structural,floor planning)
 * Payment options
+* legal actions
+* rating for contractor
