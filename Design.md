@@ -6,6 +6,7 @@ Includes ER diagrams with description
 
 # Data structure design
 Includes class diagrams and details about data structures being used
+![](![image](https://user-images.githubusercontent.com/88442293/150341735-28295f1b-de8d-4c0f-bc1a-c623476700c5.png))
 
 # List of exposed APIs
 Document all APIs being exposed
