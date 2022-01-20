@@ -1,8 +1,9 @@
-![](https://user-images.githubusercontent.com/88442293/150343193-b37d48b8-8223-4c68-8484-02a0d425da39.png)# System Architecture
+# System Architecture
 Includes Architecture diagram / interactions between different components
 
 # Database design
 Includes ER diagrams with description
+![](https://user-images.githubusercontent.com/88442293/150343193-b37d48b8-8223-4c68-8484-02a0d425da39.png)
 
 # Data structure design
 Includes class diagrams and details about data structures being used
